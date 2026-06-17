@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Task Manager Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="dark">
+
+    <div class="container">
+
+        <!-- HEADER -->
+
+        <header class="header">
+
+            <div class="header-content">
+                <h1>Task Manager Pro</h1>
+                <p>
+                    DOM Manipulation, Events &
+                    Browser Rendering Concepts
+                </p>
+            </div>
+
+            <button id="themeToggle" class="theme-btn">
+                🌙 Dark Mode
+            </button>
+
+        </header>
+
+        <!-- STATS -->
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <h2 id="totalTasks">0</h2>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="pendingTasks">0</h2>
+                <p>Pending Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="completedTasks">0</h2>
+                <p>Completed Tasks</p>
+            </div>
+
+        </section>
+
+        <!-- CREATE TASK -->
+
+        <section class="task-form">
+
+            <h2>Create New Task</h2>
+
+            <div class="form-group">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter task title">
+
+                <select id="categorySelect">
+
+                    <option value="Work">
+                        Work
+                    </option>
+
+                    <option value="Study">
+                        Study
+                    </option>
+
+                    <option value="Personal">
+                        Personal
+                    </option>
+
+                    <option value="Fitness">
+                        Fitness
+                    </option>
+
+                </select>
+
+                <button id="addTaskBtn">
+                    Add Task
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- FILTERS -->
+
+        <section class="controls">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search Tasks">
+
+            <select id="filterCategory">
+
+                <option value="All">
+                    All Categories
+                </option>
+
+                <option value="Work">
+                    Work
+                </option>
+
+                <option value="Study">
+                    Study
+                </option>
+
+                <option value="Personal">
+                    Personal
+                </option>
+
+                <option value="Fitness">
+                    Fitness
+                </option>
+
+            </select>
+
+            <button id="clearAllBtn">
+                Clear All
+            </button>
+
+        </section>
+
+        <!-- TASKS -->
+
+        <section>
+
+            <h2 class="section-title">
+                Tasks
+            </h2>
+
+            <div
+                id="taskContainer"
+                class="task-container">
+
+            </div>
+
+        </section>
+
+        <!-- ATTRIBUTE VS PROPERTY -->
+
+        <section class="demo-section">
+
+            <h2>
+                Attributes vs Properties
+            </h2>
+
+            <input
+                type="text"
+                id="demoInput"
+                value="Initial Value">
+
+            <button id="checkAttrBtn">
+                Check Difference
+            </button>
+
+            <div id="attributeOutput">
+
+            </div>
+
+        </section>
+
+        <!-- DOM METHODS DEMO -->
+
+        <section class="demo-section">
+
+            <h2>
+                DOM Methods Demonstration
+            </h2>
+
+            <button id="domDemoBtn">
+                Run DOM Methods Demo
+            </button>
+
+            <div id="domDemo"></div>
+
+        </section>
+
+        <!-- EVENT PROPAGATION -->
+
+        <section class="demo-section">
+
+            <h2>
+                Event Bubbling & Capturing
+            </h2>
+
+            <div class="grandparent">
+
+                Grandparent
+
+                <div class="parent">
+
+                    Parent
+
+                    <button id="childBtn">
+                        Child Button
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div id="eventLog">
+
+            </div>
+
+        </section>
+
+        <!-- BROWSER PIPELINE -->
+
+        <section class="pipeline-section">
+
+            <h2>
+                Browser Rendering Pipeline
+            </h2>
+
+            <div class="pipeline">
+
+                <div class="pipeline-card">
+                    HTML
+                </div>
+
+                <div class="arrow">↓</div>
+
+                <div class="pipeline-card">
+                    Parsing
+                </div>
+
+                <div class="arrow">↓</div>
+
+                <div class="pipeline-card">
+                    Tokenization
+                </div>
+
+                <div class="arrow">↓</div>
+
+                <div class="pipeline-card">
+                    DOM Tree
+                </div>
+
+                <div class="arrow">↓</div>
+
+                <div class="pipeline-card">
+                    CSSOM Tree
+                </div>
+
+                <div class="arrow">↓</div>
+
+                <div class="pipeline-card">
+                    Render Tree
+                </div>
+
+                <div class="arrow">↓</div>
+
+                <div class="pipeline-card">
+                    Layout & Paint
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+
+            <p>
+                Built with DOM Manipulation,
+                Event Delegation,
+                Local Storage &
+                Rendering Concepts
+            </p>
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
